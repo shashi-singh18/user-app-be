@@ -1,0 +1,4 @@
+app:
+  jwt:
+    secret: "change-this-256-bit-secret-at-least-32-chars" # use env var in prod
+    expiration: 3600000 # 1 hour in ms
